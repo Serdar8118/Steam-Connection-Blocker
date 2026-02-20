@@ -4,6 +4,12 @@
 
 Steam aile kütüphanesinde paylaşılan **hikaye modlu (story)** ve **tek oyunculu (single-player)** oyunları aynı anda oynamanızı sağlayan kullanışlı masaüstü uygulaması.
 
+## 📸 Uygulamadan Ekran Görüntüleri
+
+![Ana ekran](docs/screenshots/app-main.png)
+![Bağlantı engelli durumu](docs/screenshots/app-blocked.png)
+![Sorun giderme araçları](docs/screenshots/app-troubleshooting.png)
+
 ## 🎯 Amaç
 
 Bu uygulama, Steam'in aile kütüphanesi kısıtlamasını aşmak için tasarlanmıştır. Normalde bir hesap çevrimiçi oynarken, aile kütüphanesini paylaşan diğer hesaplar aynı oyun oynayamaz. Bu uygulama ile:
